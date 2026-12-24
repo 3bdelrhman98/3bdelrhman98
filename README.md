@@ -2,6 +2,12 @@
   <img src="./assets/banner.svg" alt="Abdelrahman Ahmed — Cybersecurity, SOC Analyst, Ethical Hacking, Bug Bounty, CCNA & MCSA" width="100%" />
 </div>
 
+<div align="center">
+  <a href="https://3bdelrhman98.github.io">
+    <img src="https://img.shields.io/badge/LIVE_INTERACTIVE_PORTFOLIO-3bdelrhman98.github.io-10B981?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=09111E" alt="Live Interactive Portfolio" />
+  </a>
+</div>
+
 <br />
 
 ### About Me
