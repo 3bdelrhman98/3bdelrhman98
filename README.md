@@ -79,13 +79,6 @@ I'm **Abdelrahman**, a **Computer Science undergraduate at Misr University for S
 ![Git](https://img.shields.io/badge/Git-0D1526?style=for-the-badge&logo=git&logoColor=FB923C)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0D1526?style=for-the-badge&logo=githubactions&logoColor=818CF8)
 
-**AI & Automation**
-
-![Google Gemini](https://img.shields.io/badge/Gemini_Live_API-0D1526?style=for-the-badge&logo=googlegemini&logoColor=818CF8)
-![Anthropic Claude](https://img.shields.io/badge/Claude_%26_MCP-0D1526?style=for-the-badge&logo=anthropic&logoColor=FCD34D)
-![Linux](https://img.shields.io/badge/Linux_%26_VMs-0D1526?style=for-the-badge&logo=linux&logoColor=E2E8F0)
-![PowerShell](https://img.shields.io/badge/GitHub_CLI-0D1526?style=for-the-badge&logo=github&logoColor=38BDF8)
-
 </div>
 
 <br />
