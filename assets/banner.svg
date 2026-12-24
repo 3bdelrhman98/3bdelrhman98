@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="232" viewBox="0 0 900 232" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0D1526"/>
+      <stop offset="100%" stop-color="#091322"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 40) rotate(135) scale(340 210)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIndigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 215) rotate(-25) scale(320 180)">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="44" y1="70" x2="360" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#7DD3FC"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="900" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#1E293B" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="topLine" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="72%" stop-color="#818CF8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#38BDF8" fill-opacity="0.11"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="230" rx="16"/>
+    </clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, 'Courier New', monospace; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes blinkCursor {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes shimmer {
+        0% { transform: translateX(-260px); opacity: 0; }
+        20% { opacity: 0.9; }
+        80% { opacity: 0.9; }
+        100% { transform: translateX(920px); opacity: 0; }
+      }
+      .pulse { animation: pulseDot 2.2s ease-in-out infinite; }
+      .cursor { animation: blinkCursor 1.1s step-end infinite; }
+      .scan { animation: shimmer 5.5s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base & ambient glows -->
+    <rect width="900" height="232" fill="url(#bg)"/>
+    <rect width="900" height="232" fill="url(#dotGrid)"/>
+    <rect width="900" height="232" fill="url(#glowCyan)"/>
+    <rect width="900" height="232" fill="url(#glowIndigo)"/>
+
+    <!-- Subtle top accent line & scan highlight -->
+    <rect x="0" y="0" width="900" height="2" fill="url(#topLine)"/>
+    <rect class="scan" x="0" y="0" width="180" height="2" fill="#E0F2FE"/>
+
+    <!-- Status pill -->
+    <rect x="44" y="28" width="218" height="24" rx="12" fill="#0B192C" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1"/>
+    <circle class="pulse" cx="60" cy="40" r="4" fill="#34D399"/>
+    <text x="72" y="44" class="mono" font-size="10.5" font-weight="600" fill="#7DD3FC" letter-spacing="1.1">ONLINE · EGYPT (UTC+2)</text>
+
+    <!-- Main Name -->
+    <text x="44" y="102" class="sans" font-size="42" font-weight="800" fill="url(#nameGrad)" letter-spacing="-0.6">Abdelrahman</text>
+
+    <!-- Handle + University (single text with tspan for exact spacing across all OS fonts) -->
+    <text x="44" y="130" font-size="13.5">
+      <tspan class="mono" font-weight="600" fill="#38BDF8">@3bdelrhman98</tspan>
+      <tspan class="sans" fill="#475569">  ·  </tspan>
+      <tspan class="sans" font-weight="500" fill="#94A3B8">Computer Science Student @ MUST</tspan>
+    </text>
+
+    <!-- Core identity tagline -->
+    <text x="44" y="160" class="sans" font-size="14.5" font-weight="500" fill="#E2E8F0">Software Engineering  ·  Cybersecurity  ·  AI Systems  ·  Full-Stack</text>
+
+    <!-- Terminal prompt footer -->
+    <text x="44" y="196" class="mono" font-size="12">
+      <tspan fill="#34D399">$</tspan>
+      <tspan fill="#94A3B8"> Build reliable systems. Break insecure ones. Automate the rest.</tspan>
+      <tspan class="cursor" fill="#38BDF8"> ▌</tspan>
+    </text>
+
+    <!-- Right-side mini terminal card -->
+    <rect x="606" y="24" width="252" height="184" rx="12" fill="#060B14" fill-opacity="0.92" stroke="#1E293B" stroke-width="1.2"/>
+    <rect x="606" y="24" width="252" height="28" rx="12" fill="#0F172A"/>
+    <rect x="606" y="40" width="252" height="12" fill="#0F172A"/>
+    <line x1="606" y1="52" x2="858" y2="52" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="623" cy="38" r="4" fill="#F87171" fill-opacity="0.85"/>
+    <circle cx="637" cy="38" r="4" fill="#FBBF24" fill-opacity="0.85"/>
+    <circle cx="651" cy="38" r="4" fill="#34D399" fill-opacity="0.85"/>
+    <text x="668" y="42" class="mono" font-size="11" fill="#64748B">profile.json</text>
+
+    <text x="622" y="74" class="mono" font-size="11.5" fill="#64748B">{</text>
+    <text x="636" y="92" class="mono" font-size="11.5">
+      <tspan fill="#7DD3FC">"degree"</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#A5F3FC">"B.Sc. CS @ MUST"</tspan><tspan fill="#64748B">,</tspan>
+    </text>
+    <text x="636" y="110" class="mono" font-size="11.5">
+      <tspan fill="#7DD3FC">"tracks"</tspan><tspan fill="#94A3B8">: [</tspan>
+    </text>
+    <text x="650" y="128" class="mono" font-size="11.5">
+      <tspan fill="#34D399">"Cybersecurity"</tspan><tspan fill="#64748B">,</tspan>
+    </text>
+    <text x="650" y="146" class="mono" font-size="11.5">
+      <tspan fill="#C4B5FD">"AI &amp; Automation"</tspan><tspan fill="#64748B">,</tspan>
+    </text>
+    <text x="650" y="164" class="mono" font-size="11.5">
+      <tspan fill="#FCD34D">"Full-Stack &amp; C++"</tspan>
+    </text>
+    <text x="636" y="182" class="mono" font-size="11.5" fill="#94A3B8">]</text>
+    <text x="622" y="198" class="mono" font-size="11.5" fill="#64748B">}</text>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.75" y="0.75" width="898.5" height="230.5" rx="16" stroke="url(#borderGrad)" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="76" viewBox="0 0 900 76" fill="none">
+  <defs>
+    <linearGradient id="fBg" x1="0" y1="0" x2="900" y2="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0D1526"/>
+      <stop offset="100%" stop-color="#070B14"/>
+    </linearGradient>
+    <linearGradient id="fLine" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="65%" stop-color="#818CF8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, 'Courier New', monospace; }
+    </style>
+  </defs>
+  <rect x="0.75" y="0.75" width="898.5" height="74.5" rx="14" fill="url(#fBg)" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="120" y="1" width="660" height="1.5" fill="url(#fLine)"/>
+  <text x="450" y="33" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#E2E8F0">Always learning. Always building. Open to collaborations &amp; challenging projects.</text>
+  <text x="450" y="54" text-anchor="middle" class="mono" font-size="11.5" fill="#38BDF8">github.com/3bdelrhman98  ·  Misr University for Science &amp; Technology (MUST)  ·  Egypt</text>
+</svg>

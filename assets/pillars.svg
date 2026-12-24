@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="162" viewBox="0 0 900 162" fill="none">
+  <defs>
+    <linearGradient id="c1Bg" x1="0" y1="0" x2="284" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1324"/>
+      <stop offset="100%" stop-color="#080E1B"/>
+    </linearGradient>
+    <linearGradient id="c2Bg" x1="308" y1="0" x2="592" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09181D"/>
+      <stop offset="100%" stop-color="#080E1B"/>
+    </linearGradient>
+    <linearGradient id="c3Bg" x1="616" y1="0" x2="900" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#121129"/>
+      <stop offset="100%" stop-color="#080E1B"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, 'Courier New', monospace; }
+    </style>
+  </defs>
+
+  <!-- Card 1: Software & Full-Stack -->
+  <g>
+    <rect x="1" y="3" width="282" height="154" rx="14" fill="url(#c1Bg)" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1.2"/>
+    <rect x="20" y="20" width="34" height="34" rx="9" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
+    <!-- Code icon </> -->
+    <path d="M33 32L28 37L33 42M41 32L46 37L41 42M39 30L35 44" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="66" y="35" class="sans" font-size="14.5" font-weight="700" fill="#F8FAFC">Software &amp; Full-Stack</text>
+    <text x="66" y="51" class="mono" font-size="10.5" fill="#38BDF8">SYSTEMS · WEB · APPS</text>
+    <line x1="20" y1="68" x2="264" y2="68" stroke="#1E293B" stroke-width="1"/>
+    <text x="20" y="92" class="sans" font-size="12.5" fill="#CBD5E1">• C++ data structures &amp; core algorithms</text>
+    <text x="20" y="114" class="sans" font-size="12.5" fill="#CBD5E1">• Python, TypeScript &amp; Flask backends</text>
+    <text x="20" y="136" class="sans" font-size="12.5" fill="#CBD5E1">• Interactive web apps &amp; desktop HUDs</text>
+  </g>
+
+  <!-- Card 2: Cybersecurity & AppSec -->
+  <g>
+    <rect x="309" y="3" width="282" height="154" rx="14" fill="url(#c2Bg)" stroke="#34D399" stroke-opacity="0.32" stroke-width="1.2"/>
+    <rect x="328" y="20" width="34" height="34" rx="9" fill="#34D399" fill-opacity="0.12" stroke="#34D399" stroke-opacity="0.35" stroke-width="1"/>
+    <!-- Shield icon -->
+    <path d="M345 27L354 30.5V36.8C354 42.1 350.2 45.7 345 47.5C339.8 45.7 336 42.1 336 36.8V30.5L345 27Z" stroke="#34D399" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M341.8 37.3L344 39.5L348.5 34.8" stroke="#34D399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="374" y="35" class="sans" font-size="14.5" font-weight="700" fill="#F8FAFC">Cybersecurity &amp; AppSec</text>
+    <text x="374" y="51" class="mono" font-size="10.5" fill="#34D399">OFFENSIVE · DEFENSIVE</text>
+    <line x1="328" y1="68" x2="572" y2="68" stroke="#1E293B" stroke-width="1"/>
+    <text x="328" y="92" class="sans" font-size="12.5" fill="#CBD5E1">• Web vulnerability labs (SSTI, CSRF)</text>
+    <text x="328" y="114" class="sans" font-size="12.5" fill="#CBD5E1">• Traffic &amp; app auditing (ZAP, Wireshark)</text>
+    <text x="328" y="136" class="sans" font-size="12.5" fill="#CBD5E1">• Hardening &amp; secure-by-design coding</text>
+  </g>
+
+  <!-- Card 3: AI Systems & Automation -->
+  <g>
+    <rect x="617" y="3" width="282" height="154" rx="14" fill="url(#c3Bg)" stroke="#818CF8" stroke-opacity="0.32" stroke-width="1.2"/>
+    <rect x="636" y="20" width="34" height="34" rx="9" fill="#818CF8" fill-opacity="0.12" stroke="#818CF8" stroke-opacity="0.35" stroke-width="1"/>
+    <!-- Spark / AI core icon -->
+    <path d="M653 27L655.4 34.6L663 37L655.4 39.4L653 47L650.6 39.4L643 37L650.6 34.6L653 27Z" stroke="#A5B4FC" stroke-width="1.7" stroke-linejoin="round"/>
+    <text x="682" y="35" class="sans" font-size="14.5" font-weight="700" fill="#F8FAFC">AI Systems &amp; Agents</text>
+    <text x="682" y="51" class="mono" font-size="10.5" fill="#A5B4FC">VOICE · MCP · AUTOMATION</text>
+    <line x1="636" y1="68" x2="880" y2="68" stroke="#1E293B" stroke-width="1"/>
+    <text x="636" y="92" class="sans" font-size="12.5" fill="#CBD5E1">• Real-time voice AI &amp; wake-word apps</text>
+    <text x="636" y="114" class="sans" font-size="12.5" fill="#CBD5E1">• Autonomous agents, MCP &amp; tool chains</text>
+    <text x="636" y="136" class="sans" font-size="12.5" fill="#CBD5E1">• Telegram bots &amp; Windows automation</text>
+  </g>
+</svg>
