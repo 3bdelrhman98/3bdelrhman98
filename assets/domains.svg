@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="332" viewBox="0 0 900 332" fill="none">
+  <defs>
+    <linearGradient id="gSoc" x1="0" y1="0" x2="438" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07191A"/>
+      <stop offset="100%" stop-color="#070C16"/>
+    </linearGradient>
+    <linearGradient id="gOff" x1="462" y1="0" x2="900" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E0B15"/>
+      <stop offset="100%" stop-color="#070C16"/>
+    </linearGradient>
+    <linearGradient id="gNet" x1="0" y1="174" x2="438" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#081628"/>
+      <stop offset="100%" stop-color="#070C16"/>
+    </linearGradient>
+    <linearGradient id="gSys" x1="462" y1="174" x2="900" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1B1508"/>
+      <stop offset="100%" stop-color="#070C16"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, 'Courier New', monospace; }
+    </style>
+  </defs>
+
+  <!-- Card 1 (Top-Left): SOC Analyst & Blue Team -->
+  <g>
+    <rect x="1" y="2" width="437" height="154" rx="14" fill="url(#gSoc)" stroke="#10B981" stroke-opacity="0.38" stroke-width="1.2"/>
+    <rect x="20" y="18" width="36" height="36" rx="9" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.42" stroke-width="1"/>
+    <!-- Shield-check icon -->
+    <path d="M38 26L47 29.6V36C47 41.3 43.2 44.9 38 46.7C32.8 44.9 29 41.3 29 36V29.6L38 26Z" stroke="#34D399" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M34.7 36.4L37 38.7L41.6 33.9" stroke="#34D399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="68" y="34" class="sans" font-size="15.5" font-weight="700" fill="#F8FAFC">SOC Analyst &amp; Blue Team</text>
+    <text x="68" y="50" class="mono" font-size="10.2" fill="#34D399">MONITORING · PCAP FORENSICS · INCIDENT RESPONSE</text>
+    <line x1="20" y1="65" x2="418" y2="65" stroke="#1E293B" stroke-width="1"/>
+    <text x="20" y="88" class="sans" font-size="12.6" fill="#CBD5E1">• Wireshark deep packet forensics (ARP Poisoning &amp; MAC Flood PCAPs)</text>
+    <text x="20" y="110" class="sans" font-size="12.6" fill="#CBD5E1">• Incident reporting, root-cause triage &amp; switch-level containment</text>
+    <text x="20" y="132" class="sans" font-size="12.6" fill="#CBD5E1">• IDS/IPS (Snort), Stateful Firewalls, DMZ, DNS Sinkhole &amp; Phishing labs</text>
+  </g>
+
+  <!-- Card 2 (Top-Right): Ethical Hacking & Bug Bounty -->
+  <g>
+    <rect x="462" y="2" width="437" height="154" rx="14" fill="url(#gOff)" stroke="#F43F5E" stroke-opacity="0.38" stroke-width="1.2"/>
+    <rect x="481" y="18" width="36" height="36" rx="9" fill="#F43F5E" fill-opacity="0.14" stroke="#F43F5E" stroke-opacity="0.42" stroke-width="1"/>
+    <!-- Crosshair / Target icon -->
+    <circle cx="499" cy="36" r="8" stroke="#FB7185" stroke-width="1.7"/>
+    <circle cx="499" cy="36" r="2.5" fill="#FB7185"/>
+    <path d="M499 25V29M499 43V47M488 36H492M506 36H510" stroke="#FB7185" stroke-width="1.7" stroke-linecap="round"/>
+    <text x="529" y="34" class="sans" font-size="15.5" font-weight="700" fill="#F8FAFC">Ethical Hacking &amp; Bug Bounty</text>
+    <text x="529" y="50" class="mono" font-size="10.2" fill="#FB7185">WEB APPSEC · API AUDITS · EXPLOITATION &amp; FIXES</text>
+    <line x1="481" y1="65" x2="879" y2="65" stroke="#1E293B" stroke-width="1"/>
+    <text x="481" y="88" class="sans" font-size="12.6" fill="#CBD5E1">• API &amp; JSON-RPC authorization testing (PrivEsc, IDOR, CWE-862)</text>
+    <text x="481" y="110" class="sans" font-size="12.6" fill="#CBD5E1">• OWASP Top 10: SSTI, CSRF, SSRF, SQLi, XSS, Command Injection</text>
+    <text x="481" y="132" class="sans" font-size="12.6" fill="#CBD5E1">• Burp Suite, OWASP ZAP, FFUF fuzzing, Postman &amp; SonarQube (SAST)</text>
+  </g>
+
+  <!-- Card 3 (Bottom-Left): CCNA Enterprise Networking -->
+  <g>
+    <rect x="1" y="176" width="437" height="154" rx="14" fill="url(#gNet)" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1.2"/>
+    <rect x="20" y="192" width="36" height="36" rx="9" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1"/>
+    <!-- Network topology icon -->
+    <circle cx="38" cy="203" r="3" stroke="#38BDF8" stroke-width="1.7"/>
+    <circle cx="30" cy="217" r="3" stroke="#38BDF8" stroke-width="1.7"/>
+    <circle cx="46" cy="217" r="3" stroke="#38BDF8" stroke-width="1.7"/>
+    <path d="M36.5 205.8L31.5 214.2M39.5 205.8L44.5 214.2M33 217H43" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="68" y="208" class="sans" font-size="15.5" font-weight="700" fill="#F8FAFC">CCNA Enterprise Networking</text>
+    <text x="68" y="224" class="mono" font-size="10.2" fill="#38BDF8">ROUTING · SWITCHING · L2/L3 HARDENING</text>
+    <line x1="20" y1="239" x2="418" y2="239" stroke="#1E293B" stroke-width="1"/>
+    <text x="20" y="262" class="sans" font-size="12.6" fill="#CBD5E1">• Multi-branch corporate topologies in Cisco Packet Tracer (84+ hosts)</text>
+    <text x="20" y="284" class="sans" font-size="12.6" fill="#CBD5E1">• VLANs, Trunking, STP, MLS Inter-VLAN Routing, OSPF &amp; Static Routing</text>
+    <text x="20" y="306" class="sans" font-size="12.6" fill="#CBD5E1">• Port Security, unused port shutdown, DHCP servers &amp; VTY/SSH security</text>
+  </g>
+
+  <!-- Card 4 (Bottom-Right): MCSA & Windows Infrastructure -->
+  <g>
+    <rect x="462" y="176" width="437" height="154" rx="14" fill="url(#gSys)" stroke="#F59E0B" stroke-opacity="0.38" stroke-width="1.2"/>
+    <rect x="481" y="192" width="36" height="36" rx="9" fill="#F59E0B" fill-opacity="0.14" stroke="#F59E0B" stroke-opacity="0.42" stroke-width="1"/>
+    <!-- Server rack icon -->
+    <rect x="490" y="201" width="18" height="7" rx="1.8" stroke="#FCD34D" stroke-width="1.6"/>
+    <rect x="490" y="212" width="18" height="7" rx="1.8" stroke="#FCD34D" stroke-width="1.6"/>
+    <circle cx="494" cy="204.5" r="1" fill="#FCD34D"/>
+    <circle cx="494" cy="215.5" r="1" fill="#FCD34D"/>
+    <text x="529" y="208" class="sans" font-size="15.5" font-weight="700" fill="#F8FAFC">MCSA &amp; Windows Server Lab</text>
+    <text x="529" y="224" class="mono" font-size="10.2" fill="#FCD34D">ACTIVE DIRECTORY · GPO · ENTERPRISE INFRA</text>
+    <line x1="481" y1="239" x2="879" y2="239" stroke="#1E293B" stroke-width="1"/>
+    <text x="481" y="262" class="sans" font-size="12.6" fill="#CBD5E1">• Active Directory Domain Services (PDC + Domain-Joined Win11 Lab)</text>
+    <text x="481" y="284" class="sans" font-size="12.6" fill="#CBD5E1">• Group Policy (GPO) hardening, DNS, DHCP, VPN &amp; Server Backup</text>
+    <text x="481" y="306" class="sans" font-size="12.6" fill="#CBD5E1">• NIC Teaming, Storage/Disk Quotas, IIS &amp; Print Server on VMware</text>
+  </g>
+</svg>
