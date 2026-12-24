@@ -61,8 +61,6 @@ I'm **Abdelrahman**, a **Computer Science undergraduate at Misr University for S
 
 ![Python](https://img.shields.io/badge/Python-0D1526?style=for-the-badge&logo=python&logoColor=38BDF8)
 ![C++](https://img.shields.io/badge/C%2B%2B-0D1526?style=for-the-badge&logo=cplusplus&logoColor=38BDF8)
-![TypeScript](https://img.shields.io/badge/TypeScript-0D1526?style=for-the-badge&logo=typescript&logoColor=38BDF8)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1526?style=for-the-badge&logo=javascript&logoColor=FBBF24)
 ![HTML5](https://img.shields.io/badge/HTML5-0D1526?style=for-the-badge&logo=html5&logoColor=FB923C)
 ![CSS3](https://img.shields.io/badge/CSS3-0D1526?style=for-the-badge&logo=css3&logoColor=38BDF8)
 ![SQL](https://img.shields.io/badge/SQL-0D1526?style=for-the-badge&logo=sqlite&logoColor=7DD3FC)
